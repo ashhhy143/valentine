@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Babe ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 30px 15px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h1, h2 {
+    margin: 15px 0;
+}
+
+.card {
+    background: rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+button {
+    background: white;
+    color: #2575fc;
+    border: none;
+    padding: 12px 22px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #e4ecff;
+}
+
+.heart {
+    font-size: 70px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+img {
+    max-width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="heart">❤️</div>
+<h1>Hey Babe 💙</h1>
+<p>This is something small but made with my whole heart just for you.</p>
+
+<div class="card">
+<h2>Before everything… let’s play a small quiz 😌</h2>
+<button onclick="next(1)">Start 💕</button>
+</div>
+
+<div class="card hidden" id="q1">
+<h2>What colour do you love the most?</h2>
+<button onclick="next(2)">Blue 💙</button>
+<button onclick="next(2)">Black 🖤</button>
+</div>
+
+<div class="card hidden" id="q2">
+<h2>What food makes you happy always?</h2>
+<button onclick="next(3)">Fried Rice 🍚</button>
+<button onclick="next(3)">Anything if it's with you 😏</button>
+</div>
+
+<div class="card hidden" id="q3">
+<h2>Where did we first feel like "yeah this is real"?</h2>
+<button onclick="next(4)">Our first meetup 🥹</button>
+<button onclick="next(4)">The theatre kiss 😘</button>
+</div>
+
+<div class="card hidden" id="q4">
+<h2>What do I love the most about you?</h2>
+<button onclick="next(5)">Your innocence 🥺</button>
+<button onclick="next(5)">Your childishness 😆</button>
+<button onclick="next(5)">Everything ❤️</button>
+</div>
+
+<div class="card hidden" id="final">
+
+<h2>Now read this slowly ❤️</h2>
+
+<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+
+<p style="font-size:18px; line-height:1.7;">
+
+Hey Sheikhaaa… my babe 💙<br><br>
+
+I don’t even know where to start because what we have is something I never planned, never expected, but something I’m so damn grateful for. We were just two random people, acting like best friends, fooling around, teasing, flirting without saying anything directly… but deep inside, we both knew there was something real growing.<br><br>
+
+Those 3–4 months of fake friendship, the late talks, the teasing, the hints, the cute snaps, the way you react when I admire you, the way you blush, the way you join my childishness — everything slowly made you my safe place. And then that day… our first meetup… the way you looked at me, that shy blushing face, bro that moment is still stuck in my head. And then the theatre… when you kissed me and proposed… that was the moment my heart fully chose you.<br><br>
+
+I’ve been hurt before, I’ve been used, and I lost trust in promises. But you came into my life so unexpectedly and changed everything. You made me trust again. You made me feel safe. You made me feel wanted. Your innocence, your softness, your love — it means more to me than I can ever explain in words.<br><br>
+
+This is my first ever Valentine, and I honestly couldn’t imagine it with anyone else. I don’t want temporary things, I don’t want fake promises. I want something real, something lasting, something with you. I trust you with my heart, my feelings, my future, and my life. I want to stay with you, grow with you, fight with you, laugh with you, and love you every single day.<br><br>
+
+So babe… 💙
+
+</p>
+
+<h1>Will you be my Valentine? ❤️</h1>
+<h2>Not just for today… but forever?</h2>
+
+<img src="https://media.giphy.com/media/3oz8xsaLjLVqVXr3tS/giphy.gif">
+
+</div>
+
+</div>
+
+<script>
+function next(n) {
+    document.querySelectorAll('.card').forEach(e => e.classList.add('hidden'));
+    document.getElementById('q' + n)?.classList.remove('hidden');
+    if(n === 5) document.getElementById('final').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
